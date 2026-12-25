@@ -1,135 +1,92 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/hero-phone.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero.webp">
+    <source type="image/avif" media="(max-width: 640px)" srcset="./assets/hero-phone.avif">
+    <source type="image/avif" srcset="./assets/hero.avif">
+    <img src="./assets/hero.webp" width="100%" alt="Faisal Ihsan Santoso. Behind the name, shards of metal build a mask, an eye, a black hole and a skull.">
+  </picture>
+</p>
 
-<img src="./assets/header.svg" width="100%" alt="Faisal Ihsan Santoso — security researcher" />
+**I find vulnerabilities and report them through the front door.**
 
-<br />
+Red team intern in Digital Trust & Cyber at KPMG Indonesia. Final-year Information Technology student at Telkom University. CTF player, and founder of TelSec, a student security community with more than 400 members.
 
-[![Website](./assets/badge-website.svg)](https://cyshe.me)
-[![LinkedIn](./assets/badge-linkedin.svg)](https://linkedin.com/in/faisalsan)
-[![Email](https://img.shields.io/badge/email-faisal15ihsan%40gmail.com-0a0c10?style=for-the-badge&labelColor=2a3140&logo=gmail&logoColor=c4f042)](mailto:faisal15ihsan@gmail.com)
-[![Location](https://img.shields.io/badge/Jakarta-Indonesia-8b93a7?style=for-the-badge&labelColor=0a0c10&logo=googlemaps&logoColor=c4f042)](https://github.com/CyrusSE)
+<p>
+  <a href="mailto:faisal15ihsan@gmail.com"><img src="./assets/email.png" height="40" alt="Email me"></a>&nbsp;
+  <a href="https://linkedin.com/in/faisalsan"><img src="./assets/linkedin.png" height="40" alt="LinkedIn"></a>&nbsp;
+  <a href="https://cyshe.me"><img src="./assets/site.png" height="40" alt="cyshe.me"></a>
+</p>
 
-</div>
+<h3>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/disclosures.webp">
+    <source type="image/avif" srcset="./assets/disclosures.avif">
+    <img src="./assets/disclosures.webp" width="100%" alt="Disclosures">
+  </picture>
+</h3>
 
----
+Eleven organisations have confirmed my reports in writing.
 
-Final-year Information Technology student at Telkom University with focus on offensive security, vulnerability disclosure, CTF competition, and AI-assisted security research.
+- **NASA**, Vulnerability Disclosure Policy, June 2026
+- **University of Oslo**, UiO-CERT, July 2026
+- **Nanyang Technological University**, Singapore, May 2026
+- **BSSN**, National Cyber and Crypto Agency of Indonesia, April 2026
+- **KOMDIGI-CSIRT**, Ministry of Communication and Digital Affairs, three times in April 2026
+- **KKP**, Ministry of Marine Affairs and Fisheries, July 2026
+- **Kemdiktisaintek**, Ministry of Higher Education, Science and Technology, October 2025
+- **PSSN**, National Cyber and Crypto Polytechnic, June 2026
+- **ITS**, Institut Teknologi Sepuluh Nopember, September 2026
+- **ITPLN**, Institut Teknologi PLN, June 2026
+- **PuTI**, Telkom University, January 2026
 
-## Professional Snapshot
+<h3>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/competitions.webp">
+    <source type="image/avif" srcset="./assets/competitions.avif">
+    <img src="./assets/competitions.webp" width="100%" alt="Competitions">
+  </picture>
+</h3>
 
-| GPA | CTF | Acknowledgements | Projects | Campus |
-|:---:|:---:|:----------------:|:--------:|:------:|
-| **3.94** | **20** | **9** | **10** | **13** |
+25 events so far, 17 of them on the podium. One medal above for each.
 
-<sub>Counts mirror my portfolio data · Telkom University · Information Technology</sub>
+**First.** CTF Permifest 2025, CTF iTechnoCup 2025, CTF Adikara 2024, Coding Competition 2023
 
-<br />
+**Second.** PORSIMAPTAR XXVI, CODE Challenge, ITechno Cup, TeknoCom and ARA 7.0 in 2026. Technoskill 1.0 and Cyber Competition and Digital Excellence Challenge in 2025
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Third.** GEMASTIK XIX, THE ACE, Waskita Manungal Siber and Gunadarma Code Week 2.0 in 2026. International CTF Rising Phoenix 3.0 in 2025, Competitive Programming in 2024
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CyrusSE&theme=github_dark" alt="GitHub stats" width="100%" />
+<h3><img src="./assets/projects.webp" width="100%" alt="Projects"></h3>
 
-</td>
-<td width="50%" valign="top">
+Most of my work is private. This is the part I can show.
 
-<img src="https://streak-stats.demolab.com/?user=CyrusSE&theme=dark&background=0a0c10&border=2a3140&ring=c4f042&fire=c4f042&currStreakLabel=c4f042&sideLabels=e8eaed&dates=8b93a7" alt="GitHub streak" width="100%" />
+**[agenthop](https://github.com/CyrusSE/agenthop)** moves an AI coding session from one agent to another: Claude Code, Codex, Cursor, OpenCode and more. Go.
 
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+**[use-skills](https://github.com/CyrusSE/use-skills)** picks the few installed agent skills that fit a task, and stops when none of them do.
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CyrusSE&theme=github_dark" alt="Top languages" />
+**[CTF-Writeups](https://github.com/CyrusSE/CTF-Writeups)** shows how I solved web, pwn, crypto, forensics and misc challenges. Python.
 
-</td>
-</tr>
-</table>
+**[Growtopia-Internal-Cheat](https://github.com/CyrusSE/Growtopia-Internal-Cheat)** is an ImGui menu inside a running game, built to study memory hooks and overlays. C++.
 
-## Focus Areas
+**[Discord-GrowtopiaBot](https://github.com/CyrusSE/Discord-GrowtopiaBot)** looks up players and worlds for Growtopia communities on Discord. Python.
 
-- Penetration testing and red-team operations
-- Responsible disclosure and coordinated vulnerability reporting
-- CTF competition across web, pwn, crypto, and forensics
-- Security workflow acceleration using AI tooling
+<h3><img src="./assets/experience.webp" width="100%" alt="Experience"></h3>
 
-## Recent Experience
+**KPMG Indonesia**, red team intern, October 2026 to now<br>
+Web and API penetration tests, retests and client reports.
 
-| Role | Org | Period |
-|------|-----|--------|
-| Penetration Tester – Red Team | PuTI · Telkom University | `Mar 2026 – Jun 2026` |
-| IT Security – Blue Team | PT. Pertamina Marine Engineering | `Apr 2025 – Sep 2025` |
-| Discord Bot Developer | Growtopia utilities · Python / discord.py | `2021 – 2023` |
+**PuTI, Telkom University**, penetration testing intern, March to June 2026<br>
+Checked incoming vulnerability reports and tested new applications before release.
 
-## Key Acknowledgements
+**Pertamina Group**, blue team intern, April to September 2025<br>
+SIEM, IDS/IPS and endpoint protection.
 
-Recognitions from coordinated vulnerability disclosure and security programs:
+**[TelSec](https://www.instagram.com/telsec_telu/)**, founder, March 2025 to now<br>
+Workshops and study jams for a community of more than 400 members.
 
-`NASA VDP` · `BSSN VVIP / Bug Hunter` · `KOMDIGI-CSIRT` · `NTU NSOC` · `PuTI Bug Bounty`
+**[Foresty Lab](https://forestylab.com/)**, leader, August 2025 to July 2026<br>
+Telkom University's forensic and security laboratory: 18 assistants in five divisions.
 
-## CTF Highlights
+<br>
 
-| Rank | Event |
-|:----:|-------|
-| 🥇 | CTF Permifest · CTF iTechnoCup 2025 · CTF Adikara 2024 |
-| 🥈 | CTF ARA 7.0 · TeknoCom 2026 · Technoskill · Cyber Competition |
-| 🥉 | Waskita Manungal Siber · Gunadarma Code Week 2.0 · Rising Phoenix 3.0 |
-
-<sub>Finalist appearances: PLAY IT 2026, FIND IT!, Hology, GEMASTIK · <a href="https://cyshe.me">full list</a></sub>
-
-## Featured Projects
-
-| Project | Stack | About |
-|---------|-------|-------|
-| [**agenthop**](https://github.com/CyrusSE/agenthop) | `Go` | Hop AI coding sessions across Claude, Codex, Cursor, OpenCode |
-| [**use-skills**](https://github.com/CyrusSE/use-skills) | `Agent Skills` | Quality-first meta-skill — scan, match, fail closed |
-| [**Growtopia Internal Cheat**](https://github.com/CyrusSE/Growtopia-Internal-Cheat) | `C++` | ImGui research — hooks, overlays, RE tooling |
-| [**CTF Writeups**](https://github.com/CyrusSE/CTF-Writeups) | `Python` | Web · pwn · crypto · forensics · misc |
-| [**Portofolio**](https://cyshe.me) | `React` | Live portfolio website and case-study hub |
-
-<details>
-<summary><strong>Technical Skills</strong></summary>
-
-<br />
-
-**Languages**  
-`Python` `Golang` `C++` `JavaScript`
-
-**Cybersecurity**  
-`Ethical Hacking` `Vulnerability Analysis` `Bug Hunting` `AI Pentester` `Reverse Engineering` `Digital Forensics`
-
-**Tools**  
-`Linux` `Burp Suite` `Docker` `SIEM` `IDS/IPS` `EDR` `Git` `Postman`
-
-**AI-assisted**  
-Cross-language prototyping · exploit research acceleration · code review · documentation synthesis
-
-</details>
-
-<details>
-<summary><strong>Campus Leadership</strong></summary>
-
-<br />
-
-- **Forensic and Security Laboratory** — lab leadership · [foresty.lab](https://forestylab.com/) · [@foresty.laboratory](https://www.instagram.com/foresty.laboratory/)
-- **TelSec** — founder · 400+ member cybersecurity community · [@telsec_telu](https://www.instagram.com/telsec_telu/)
-- **PRODIGI Digital Talent Center** — PIC cyber competition · ADIKARA 2025
-- Teaching assistant & practicum roles · Informatics Laboratory · Tel-U Faculty of Informatics
-
-</details>
-
-## Contact
-
-<div align="center">
-
-[![Website](./assets/badge-website-flat.svg)](https://cyshe.me)
-[![GitHub](https://img.shields.io/badge/GitHub-CyrusSE-c4f042?style=flat-square&logo=github&logoColor=0a0c10&labelColor=0a0c10)](https://github.com/CyrusSE)
-[![LinkedIn](./assets/badge-linkedin-flat.svg)](https://linkedin.com/in/faisalsan)
-[![Email](https://img.shields.io/badge/Email-faisal15ihsan%40gmail.com-c4f042?style=flat-square&logo=gmail&logoColor=0a0c10&labelColor=0a0c10)](mailto:faisal15ihsan@gmail.com)
-
-<br />
-
-<sub>Built to match <a href="https://cyshe.me">cyshe.me</a> · palette <code>#0a0c10</code> + <code>#c4f042</code></sub>
-
-</div>
+<sub>The pictures are recorded from the background of my portfolio. Skull from a 3D scan by <a href="https://sketchfab.com/3d-models/skull-downloadable-1a9db900738d44298b0bc59f68123393">martinjario</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, reduced and rebuilt from metal shards.</sub>
