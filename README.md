@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-**I find vulnerabilities and report them through the front door.**
+**I find security vulnerabilities and report them responsibly.**
 
 Red team intern at KPMG Indonesia. Final-year Information Technology student at Telkom University. Founder of TelSec, a security community with more than 400 members.
 
@@ -17,4 +17,8 @@ Red team intern at KPMG Indonesia. Final-year Information Technology student at 
 
 **Projects.** [agenthop](https://github.com/CyrusSE/agenthop), [use-skills](https://github.com/CyrusSE/use-skills), [CTF-Writeups](https://github.com/CyrusSE/CTF-Writeups)
 
-[Email](mailto:faisal15ihsan@gmail.com) · [LinkedIn](https://linkedin.com/in/faisalsan) · [cyshe.me](https://cyshe.me)
+<p>
+  <a href="mailto:faisal15ihsan@gmail.com"><img src="./assets/email.png" height="40" alt="Email me"></a>&nbsp;
+  <a href="https://linkedin.com/in/faisalsan"><img src="./assets/linkedin.png" height="40" alt="LinkedIn"></a>&nbsp;
+  <a href="https://cyshe.me"><img src="./assets/site.png" height="40" alt="cyshe.me"></a>
+</p>
