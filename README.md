@@ -84,7 +84,7 @@ SIEM, IDS/IPS and endpoint protection.
 **[TelSec](https://www.instagram.com/telsec_telu/)**, founder, March 2025 to now<br>
 Workshops and study jams for a community of more than 400 members.
 
-**[Foresty Lab](https://forestylab.com/)**, leader, August 2025 to July 2026<br>
+**[Foresty Lab](https://www.instagram.com/foresty.laboratory/)**, leader, August 2025 to July 2026<br>
 Telkom University's forensic and security laboratory: 18 assistants in five divisions.
 
 <br>
