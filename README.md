@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/header-phone.webp">
   <img src="./assets/header.webp" width="100%" alt="Faisal Ihsan Santoso">
 </picture>
+</p>
 
 **I find vulnerabilities and report them through the front door.**
 
