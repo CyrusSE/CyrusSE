@@ -18,7 +18,7 @@ Red team intern at KPMG Indonesia. Final-year Information Technology student at 
 **Projects.** [agenthop](https://github.com/CyrusSE/agenthop), [use-skills](https://github.com/CyrusSE/use-skills), [CTF-Writeups](https://github.com/CyrusSE/CTF-Writeups)
 
 <p>
-  <a href="mailto:faisal15ihsan@gmail.com"><img src="./assets/email.png" height="40" alt="Email me"></a>&nbsp;
-  <a href="https://linkedin.com/in/faisalsan"><img src="./assets/linkedin.png" height="40" alt="LinkedIn"></a>&nbsp;
-  <a href="https://cyshe.me"><img src="./assets/site.png" height="40" alt="cyshe.me"></a>
+  <a href="mailto:faisal15ihsan@gmail.com"><img src="./assets/email.png" height="38" alt="Email me"></a>&nbsp;
+  <a href="https://linkedin.com/in/faisalsan"><img src="./assets/linkedin.png" height="38" alt="LinkedIn"></a>&nbsp;
+  <a href="https://cyshe.me"><img src="./assets/site.png" height="38" alt="cyshe.me"></a>
 </p>
