@@ -21,7 +21,7 @@ Final-year Information Technology student at Telkom University. Founder of TelSe
 
 **Competitions.** 17 podium finishes in 25 events, four of them first place.
 
-**Projects.**
+**Projects**
 
 <p>
   <a href="https://github.com/CyrusSE/Growtopia-Internal-Cheat"><img src="./assets/growtopia-internal-cheat.png" height="38" alt="Growtopia Internal Cheat"></a>&nbsp;
