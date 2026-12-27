@@ -17,7 +17,7 @@ Final-year Information Technology student at Telkom University. Founder of TelSe
 
 **Currently.** Penetration testing intern at KPMG Indonesia.
 
-**Disclosures.** Acknowledged by NASA, the University of Oslo, Nanyang Technological University, BSSN and seven other organisations.
+**Disclosures.** Acknowledged by NASA, the University of Oslo, Nanyang Technological University, BSSN and eight other organisations.
 
 **Competitions.** 18 podium finishes in 26 events, four of them first place.
 
