@@ -19,7 +19,7 @@ Final-year Information Technology student at Telkom University. Founder of TelSe
 
 **Disclosures.** Acknowledged by NASA, the University of Oslo, Nanyang Technological University, BSSN and seven other organisations.
 
-**Competitions.** 17 podium finishes in 25 events, four of them first place.
+**Competitions.** 18 podium finishes in 26 events, four of them first place.
 
 **Projects**
 
